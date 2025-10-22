@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Barcelona",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": true,
+        "culture": true
+    },
+    {
+        "name": "Bali",
+        "sun": true,
+        "beach": true,
+        "mountains": true,
+        "ski": false,
+        "surf": true,
+        "culture": true
+    },
+    {
+        "name": "Stockholm",
+        "sun": false,
+        "beach": false,
+        "mountains": false,
+        "ski": false,
+        "surf": false,
+        "culture": true
+    },
+    {
+        "name": "Chamonix",
+        "sun": true,
+        "beach": false,
+        "mountains": true,
+        "ski": true,
+        "surf": false,
+        "culture": false
+    },
+    {
+        "name": "Miami",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": true,
+        "culture": false
+    },
+    {
+        "name": "Tokyo",
+        "sun": false,
+        "beach": false,
+        "mountains": false,
+        "ski": false,
+        "surf": false,
+        "culture": true
+    },
+    {
+        "name": "Rio de Janeiro",
+        "sun": true,
+        "beach": true,
+        "mountains": true,
+        "ski": false,
+        "surf": true,
+        "culture": true
+    },
+    {
+        "name": "Whistler",
+        "sun": false,
+        "beach": false,
+        "mountains": true,
+        "ski": true,
+        "surf": false,
+        "culture": false
+    },
+    {
+        "name": "Maldiverna",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": true,
+        "culture": false
+    },
+    {
+        "name": "Paris",
+        "sun": false,
+        "beach": false,
+        "mountains": false,
+        "ski": false,
+        "surf": false,
+        "culture": true
+    },
+    {
+        "name": "Dubai",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": false,
+        "culture": true
+    },
+    {
+        "name": "Phuket",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": true,
+        "culture": true
+    },
+    {
+        "name": "Luleå",
+        "sun": true,
+        "beach": false,
+        "mountains": true,
+        "ski": true,
+        "surf": false,
+        "culture": false
+    },
+    {
+        "name": "Sydney",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": true,
+        "culture": true
+    },
+    {
+        "name": "Santorini",
+        "sun": true,
+        "beach": true,
+        "mountains": false,
+        "ski": false,
+        "surf": false,
+        "culture": true
+    }
+]
